@@ -1,0 +1,308 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    /* background-image: url(nestlewater.jpg); */
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    
+}
+:root {
+  --main-bg-color: blue;
+  --main-color: white;
+}
+
+
+/* THE MAIN CONTAINER */
+
+.main-container {
+    padding: 20px;
+}
+
+ /*  THE NAV BAR*/
+
+nav {
+    display: flex;
+    list-style: none;
+    justify-content: space-evenly;
+    padding: 20px;
+    background-color: aqua;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    
+}
+
+    /* THE PAGE HEADING */
+.heading-wat {
+    margin-top: 120px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+.heading-sec {
+    width: 300px;
+}
+
+
+.heading-sec > h1 {
+    font-size: 2rem;
+}
+
+
+.heading-sec > p {
+    font-size: 1rem;
+}
+
+
+.heading-sec > button {
+    padding: 7px;
+    border-radius: 10px;
+    background-color: var(--main-bg-color);
+
+    color: var(--main-color);
+}
+
+.heading-sec > button:hover {
+
+
+    
+}
+
+.heading-sec > button:focus {
+
+    
+}
+
+/* HEADING IMAGE */
+
+
+img {
+    width: 200px;
+    height: 200px;
+    border-end-end-radius: 20px;
+    border-start-start-radius: 20px;
+}
+
+/* ABOUT PAGE */
+
+
+.about-wat {
+   text-align: justify;
+}
+
+
+.about-wat > h2 {
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 100px;
+}
+
+.about-wat > p {
+    line-height: 1.5;
+}
+
+/* WHY CHOOSE US */
+
+.choose-wat {
+    text-align: justify;
+    margin-top: 100px;
+}
+
+
+.choose-wat > h2 {
+    text-align: center;
+    text-decoration: underline;
+}
+
+.choose-card-wat {
+    background-color: grey;
+    padding: 10px;
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+}
+
+.choose-card-wat > h3 {
+    text-align: center;
+}
+
+.choose-card-wat > p {
+    text-align: justify;
+}
+
+
+.card-sec {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* PRODUCTS SECTION */
+
+.product-wat > h2 {
+    text-align: center;
+    text-decoration: underline;
+    margin-top: 100px;
+}
+
+/* CONTACT US FOR MORE */
+
+.contact-wat {
+    background-color: grey;
+    padding: 10px;
+    margin-top: 100px;
+}
+
+/* FOOTER */
+
+footer {
+    background-color: gray;
+    padding: 10px;
+    text-align: center;
+    height: 100%;
+}
+
+.hi-btn {
+    background-color: yellow;
+    color: black;
+    padding: 10px;
+    border: none;
+    position: sticky;
+    left: 100%;
+    top: 500px;
+}
+
+
+@media screen  and (max-width: 383px){
+        .heading-sec {
+    max-width: 280px;
+}
+
+img {
+    width: 200px;
+    height: 20px;
+}
+.card-sec {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: nowrap;
+}
+.choose-card-wat {
+    min-width: 200px;
+    height: 200px;
+}
+}
+
+@media (max-width: 426px) {
+    body {
+     background: linear-gradient(45deg, black, grey, aqua)
+    }
+    .heading-sec {
+    width: 350px;
+}
+    .heading-wat {
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+img {
+    margin-top: 30px;
+    width: 270px;
+    height: 270px;
+    border-end-end-radius: 20px;
+    border-start-start-radius: 20px;
+}
+.card-sec {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.choose-card-wat {
+    width: 150px;
+    height: 200px;
+}
+
+}
+
+
+@media (min-width: 1440px ) {
+    
+    nav {
+        height: 50px;
+    }
+    h1 {
+        font-size: 4em !important;
+    }
+    h2 {
+        font-size: 3em;
+    }
+    h3 {
+        font-size: 2em;
+    }
+    p {
+        font-size: 1.7em !important;
+    }
+    li {
+        font-size: 1.7em;
+    }
+            .heading-sec {
+    width: 500px;
+}
+
+img {
+    width: 400px;
+    height: 400px;
+}
+
+.choose-card-wat {
+    min-width: 400px;
+    height: 400px;
+}
+}
+
+@media (min-width: 2560px) {
+    .main-container {
+        margin-top: 200px;
+    }
+    nav {
+        height: 100px;
+    }
+    h1 {
+        font-size: 8em !important;
+    }
+    h2 {
+        font-size: 6em;
+    }
+    h3 {
+        font-size: 4em;
+    }
+    p {
+        font-size: 3.4em !important;
+    }
+    li {
+        font-size: 3.4em;
+    }
+            .heading-sec {
+    width: 1000px;
+}
+
+img {
+    width: 800px;
+    height: 800px;
+}
+
+.choose-card-wat {
+    min-width: 800px;
+    height: 800px;
+}
+}
